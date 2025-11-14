@@ -24,9 +24,7 @@ This page provides a brief description of all categories and the overall structu
 
 # WebProjects
 
-- [Portfolio](https://github.com/username/portfolio) — personal website
-- [Blog](https://github.com/username/blog) — blog with a comment system
-- [RequestsLibrary](https://github.com/username/requests-library) — HTTP request library
+Empty
 
 ---
 
