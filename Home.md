@@ -7,7 +7,7 @@ Welcome to my project documentation! This wiki describes the hierarchy and relat
 - [Web Projects](#WebProjects)
 - [Games](#Games)
 - [Study Projects](#StudyProjects)
-- [Utilities](#Utilities) -- 1 - 1
+- [Utilities](#Utilities)
 
 ---
 
@@ -30,19 +30,15 @@ Empty
 
 # Games
 
-- [DungeonCrawler](https://github.com/username/dungeoncrawler) — roguelike game
-- [PuzzleGame](https://github.com/username/puzzlegame) — puzzle game
-
+Empty
 ---
 
 # StudyProjects
 
-- [DataStructures](https://github.com/username/data-structures) — implementations of data structures
-- [Algorithms](https://github.com/username/algorithms) — popular algorithms
+Empty
 
 ---
 
 # Utilities
 
-- [FileOrganizer](https://github.com/username/file-organizer) — organizes files into directories
-- [BackupScripts](https://github.com/username/backup-scripts) — backup automation scripts
+Empty
