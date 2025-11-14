@@ -1,6 +1,7 @@
-# Wiki
+# Wik
 
 Welcome to my project documentation! This wiki describes the hierarchy and relationships between my repositories.
+
 ## ProjectsOverview
 
 This page provides a brief description of all categories and the overall structure of the projects.
