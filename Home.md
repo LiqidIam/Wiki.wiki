@@ -9,7 +9,7 @@ Welcome to my project documentation! This wiki describes the hierarchy and relat
 - [Study Projects](#StudyProjects)
 - [Utilities](#Utilities)
 
----
+
 
 # ProjectsOverview
 
@@ -48,5 +48,3 @@ This page provides a brief description of all categories and the overall structu
 
 - [FileOrganizer](https://github.com/username/file-organizer) — organizes files into directories
 - [BackupScripts](https://github.com/username/backup-scripts) — backup automation scripts
----
-Welcome to the wiki-test wiki!
