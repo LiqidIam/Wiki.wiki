@@ -3,11 +3,11 @@
 Welcome to my project documentation! This wiki describes the hierarchy and relationships between my repositories.
 
 ## Table of Contents
-- [Projects Overview](ProjectsOverview)
-- [Web Projects](WebProjects)
-- [Games](Games)
-- [Study Projects](StudyProjects)
-- [Utilities](Utilities)
+- [Projects Overview](#ProjectsOverview)
+- [Web Projects](#WebProjects)
+- [Games](#Games)
+- [Study Projects](#StudyProjects)
+- [Utilities](#Utilities)
 
 ---
 
