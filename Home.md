@@ -7,9 +7,9 @@ Welcome to my project documentation! This wiki describes the hierarchy and relat
 - [Web Projects](#WebProjects)
 - [Games](#Games)
 - [Study Projects](#StudyProjects)
-- [Utilities](#Utilities)
+- [Utilities](#Utilities) -- 1 - 1
 
-
+---
 
 # ProjectsOverview
 
