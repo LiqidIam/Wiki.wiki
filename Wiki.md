@@ -1,4 +1,4 @@
-# Wik
+# Wiki
 
 Welcome to my project documentation! This wiki describes the hierarchy and relationships between my repositories.
 
