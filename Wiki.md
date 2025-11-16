@@ -17,19 +17,19 @@ This page provides a brief description of all categories and the overall structu
 
 Empty
 
----
+
 
 # Games
 
 Empty
 
----
+
 
 # StudyProjects
 
 [desktop-tutorial](https://github.com/LiqidIam/desktop-tutorial)
 
----
+
 
 # Utilities
 
