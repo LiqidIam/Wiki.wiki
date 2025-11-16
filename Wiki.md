@@ -27,7 +27,7 @@ Empty
 
 # StudyProjects
 
-Empty
+[desktop-tutorial](https://github.com/LiqidIam/desktop-tutorial)
 
 ---
 
