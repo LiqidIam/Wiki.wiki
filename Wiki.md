@@ -19,7 +19,7 @@ Empty
 
 # Games
 
-Empty
+[console-snake](https://github.com/LiqidIam/console-snake)
 
 # StudyProjects
 
