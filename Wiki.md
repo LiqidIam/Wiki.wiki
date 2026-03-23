@@ -20,6 +20,7 @@ Empty
 # Games
 
 [console-snake](https://github.com/LiqidIam/console-snake)
+[tic-tac-toe](https://github.com/LiqidIam/tic-tac-toe)
 
 # StudyProjects
 
@@ -27,4 +28,4 @@ Empty
 
 # Utilities
 
-Empty
+[Timeline-generator-for-Obsidian](https://github.com/LiqidIam/Timeline-generator-for-Obsidian)
