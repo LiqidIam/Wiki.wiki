@@ -20,7 +20,6 @@ Empty
 # Games
 
 [console-snake](https://github.com/LiqidIam/console-snake)
-
 [tic-tac-toe](https://github.com/LiqidIam/tic-tac-toe)
 
 # StudyProjects
