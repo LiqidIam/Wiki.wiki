@@ -24,8 +24,8 @@ Empty
 
 # StudyProjects
 
-[desktop-tutorial](https://github.com/LiqidIam/desktop-tutorial)
+- [desktop-tutorial](https://github.com/LiqidIam/desktop-tutorial)
 
 # Utilities
 
-[Timeline-generator-for-Obsidian](https://github.com/LiqidIam/Timeline-generator-for-Obsidian)
+- [Timeline-generator-for-Obsidian](https://github.com/LiqidIam/Timeline-generator-for-Obsidian)
