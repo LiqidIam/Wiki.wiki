@@ -6,16 +6,11 @@ Welcome to my project documentation! This wiki describes the hierarchy and relat
 
 This page provides a brief description of all categories and the overall structure of the projects.
 
-- [Web Projects](#WebProjects) include websites and web applications.
 - [Games](#Games) cover the development of game prototypes and engines.
 - [Study Projects](#StudyProjects) consist of tasks and algorithms for learning.
 - [Utilities](#Utilities) include scripts and automation tools.
 
 ---
-
-# WebProjects
-
-Empty
 
 # Games
 
@@ -24,7 +19,7 @@ Empty
 
 # StudyProjects
 
-- [desktop-tutorial](https://github.com/LiqidIam/desktop-tutorial)
+Empty
 
 # Utilities
 
